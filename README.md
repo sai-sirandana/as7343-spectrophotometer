@@ -1,5 +1,5 @@
-# as7343-juice-spectrophotometer
-Low-cost Arduino and AS7343 spectrophotometer prototype for fruit juice analysis, with 3D-printable designs, firmware, a Python measurement viewer, and an evaluation system.
+# as7343-spectrophotometer
+Low-cost Arduino and AS7343 spectrophotometer prototype for fruit juice analysis and concentration measurement, with 3D-printable designs, an Arduino firmware, a Python measurement viewer, and an evaluation system.
 
 ## Licensing
 
